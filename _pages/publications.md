@@ -9,6 +9,8 @@ Also available on [ORCID](https://orcid.org/0000-0003-3059-5183).
 
 \* Equal contribution
 
+<div class="text-justify" markdown="1">
+
 # Peer-reviewed publications
 
 ### 2026
@@ -62,3 +64,5 @@ L. Dauban, M. Eder, M. de Haas, V.H. Franceschini-Santos, J.O. Yañez-Cuna, T. v
 ### 2021
 M. Olislagers, **K. Rademaker**, R. A. H. Adan, B. D. Lin & J. J. Luykx.\
 "Comprehensive analyses of RNA-seq and genome-wide data point to enrichment of neuronal cell type subsets in neuropsychiatric disorders". _bioRxiv_, doi: [10.1101/2021.05.06.442982](https://doi.org/10.1101/2021.05.06.442982) (July 20 2021).
+
+</div>
